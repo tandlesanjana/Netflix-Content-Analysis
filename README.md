@@ -66,31 +66,20 @@ The focus of this project is on data preparation, KPI presentation, interactive 
 
 ## 🖼️ Dashboard Preview
 
-<div align="center">
+Dashboard screenshots will be added here soon. In the meantime, you can download and explore the complete Power BI report below.
 
-**Dashboard screenshots coming soon**
+## 📥 Download the Power BI Dashboard
 
-_Adding screenshots here will let visitors preview the actual report directly from this repository._
+[**⬇️ Download Netflix Content Analysis Dashboard (.pbix)**](./Netflix%20Content%20Analysis%20DashBoard.pbix)
 
-</div>
-
-<!--
-After uploading screenshots, replace the placeholder above with:
-<div align="center">
-  <img src="assets/netflix-dashboard.png" alt="Netflix Content Analysis Dashboard" width="900"/>
-</div>
--->
+The report is included in this repository. Download the PBIX file and open it using **Microsoft Power BI Desktop** to interact with the dashboard.
 
 ## 🧰 Tools & Technologies
-
-<div align="left">
 
 | Tool | How it was used |
 |---|---|
 | **Microsoft Power BI** | Dashboard creation and data visualisation |
 | **Power Query** | Data preparation and transformation |
-
-</div>
 
 ## 🔍 What This Project Demonstrates
 
@@ -102,24 +91,21 @@ After uploading screenshots, replace the placeholder above with:
 
 ## 📂 Repository Structure
 
-```text
+~~~text
 Netflix-Content-Analysis/
 │
 ├── README.md
-├── assets/
-│   └── (dashboard screenshots to be added)
-└── Netflix-Content-Analysis.pbix
-    (Power BI report to be added)
-```
-
-_The screenshot and PBIX files will appear here once they are uploaded._
+├── Netflix Content Analysis DashBoard.pbix
+└── assets/
+    └── (dashboard screenshots to be added)
+~~~
 
 ## 🚀 How to Explore
 
-1. Browse the dashboard screenshots in this repository once available.
-2. Download the Power BI report file once it has been uploaded.
-3. Open the `.pbix` file using **Power BI Desktop**.
-4. Use the dashboard filters to explore the catalogue.
+1. Preview the project details and features in this README.
+2. [Download the Power BI report (.pbix)](./Netflix%20Content%20Analysis%20DashBoard.pbix).
+3. Open the downloaded file using **Power BI Desktop**.
+4. Use the dashboard filters to explore the Netflix catalogue.
 
 ## 💼 Skills Highlighted
 
