@@ -64,9 +64,15 @@ The focus of this project is on data preparation, KPI presentation, interactive 
 | 📅 **Release Year Filter** | Narrow the view by release year. |
 | ➕ **Date Added Filter** | Explore titles by the date they were added. |
 
-## 🖼️ Dashboard Preview
+## 🎥 Watch the Dashboard Demo
 
-Dashboard screenshots will be added here soon. In the meantime, you can download and explore the complete Power BI report below.
+See the Netflix Content Analysis Dashboard in action in my LinkedIn project video.
+
+<div align="center">
+
+[▶️ **Watch the Netflix Dashboard Demo on LinkedIn**](https://www.linkedin.com/feed/update/urn:li:activity:7489667466810363904/)
+
+</div>
 
 ## 📥 Download the Power BI Dashboard
 
@@ -97,12 +103,12 @@ Netflix-Content-Analysis/
 ├── README.md
 ├── Netflix Content Analysis DashBoard.pbix
 └── assets/
-    └── (dashboard screenshots to be added)
+    └── (dashboard screenshots can be added here)
 ~~~
 
 ## 🚀 How to Explore
 
-1. Preview the project details and features in this README.
+1. Watch the [LinkedIn dashboard demo](https://www.linkedin.com/feed/update/urn:li:activity:7489667466810363904/).
 2. [Download the Power BI report (.pbix)](./Netflix%20Content%20Analysis%20DashBoard.pbix).
 3. Open the downloaded file using **Power BI Desktop**.
 4. Use the dashboard filters to explore the Netflix catalogue.
