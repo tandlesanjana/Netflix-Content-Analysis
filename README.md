@@ -80,6 +80,12 @@ See the Netflix Content Analysis Dashboard in action in my LinkedIn project vide
 
 The report is included in this repository. Download the PBIX file and open it using **Microsoft Power BI Desktop** to interact with the dashboard.
 
+## 📚 Project Documentation
+
+Want the detailed project overview, dataset information, dashboard components, workflow, and instructions for opening the report?
+
+[📖 **Read the Project Documentation**](./PROJECT_DOCUMENTATION.md)
+
 ## 🧰 Tools & Technologies
 
 | Tool | How it was used |
