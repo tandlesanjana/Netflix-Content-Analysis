@@ -2,9 +2,7 @@
 
 <div align="center">
 
-<img src="https://images.unsplash.com/photo-1485095329183-d0797cdc5676?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000&h=720&crop=entropy" width="100%" alt="Cinematic movie theatre with red velvet seats and a bright movie screen"/>
-
-<a href="https://github.com/tandlesanjana/Netflix-Content-Analysis"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=38&duration=2800&pause=900&color=E50914&center=true&vCenter=true&repeat=true&width=900&height=90&lines=NETFLIX+CONTENT+ANALYSIS" alt="Animated Netflix Content Analysis title in bright red"/></a>
+<a href="https://github.com/tandlesanjana/Netflix-Content-Analysis"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=900&size=46&duration=2600&pause=850&color=E50914&background=080808&center=true&vCenter=true&repeat=true&width=1000&height=120&lines=NETFLIX+CONTENT+ANALYSIS" alt="Bold animated Netflix Content Analysis title in bright Netflix red on a cinematic black background"/></a>
 
 <sub>STREAMING DATA • VISUAL STORIES • INSIGHTS</sub>
 
