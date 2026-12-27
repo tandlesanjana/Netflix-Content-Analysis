@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<table align="center" border="0" cellpadding="0" cellspacing="0"><tr><td align="center" valign="middle"><img src="https://cdn.simpleicons.org/netflix/E50914" height="66" alt="Netflix N logo"/></td><td align="center" valign="middle"><a href="https://github.com/tandlesanjana/Netflix-Content-Analysis"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&weight=700&size=54&duration=2600&pause=850&color=E50914&background=080808&center=true&vCenter=true&repeat=true&width=900&height=115&lines=NETFLIX+CONTENT+ANALYSIS" alt="Bold animated Netflix Content Analysis title in a tall, condensed Netflix-inspired font"/></a></td></tr></table>
+<table align="center" border="0" cellpadding="0" cellspacing="0"><tr><td align="center" valign="middle"><img src="https://img.shields.io/badge/-%20-E50914?style=for-the-badge&logo=netflix&logoColor=white" height="66" alt="Netflix N logo"/></td><td align="center" valign="middle"><a href="https://github.com/tandlesanjana/Netflix-Content-Analysis"><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&weight=700&size=54&duration=2600&pause=850&color=E50914&background=080808&center=true&vCenter=true&repeat=true&width=900&height=115&lines=NETFLIX+CONTENT+ANALYSIS" alt="Bold animated Netflix Content Analysis title in a tall, condensed Netflix-inspired font"/></a></td></tr></table>
 
 <sub>STREAMING DATA • VISUAL STORIES • INSIGHTS</sub>
 
@@ -32,6 +32,10 @@ What does Netflix's content catalogue look like when explored through data?
 The **Netflix Content Analysis Dashboard** uses Microsoft Power BI to turn catalogue records into an interactive visual report. It helps explore the balance between Movies and TV Shows and examine how titles are distributed across countries, ratings, release years and dates added to the platform.
 
 The project highlights practical data analytics skills: preparing data, presenting KPIs, designing visuals and using filters to explore information from different perspectives.
+
+## 🗂️ Data source
+
+The dataset used for this analysis was sourced from Kaggle: [Netflix Movies and TV Shows](https://www.kaggle.com/datasets/shivamb/netflix-shows). It contains catalogue information such as title, type, country, rating, release year and date added.
 
 ## ✨ Dashboard preview
 
