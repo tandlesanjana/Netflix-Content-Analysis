@@ -4,7 +4,9 @@
 
 <img src="https://images.unsplash.com/photo-1485095329183-d0797cdc5676?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000&h=720&crop=entropy" width="100%" alt="Cinematic movie theatre with red velvet seats and a bright movie screen"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=115&color=0:080808,50:171717,100:080808&text=NETFLIX%20CONTENT%20ANALYSIS&fontColor=E50914&fontSize=38&fontAlignY=48&desc=STREAMING%20DATA%20%E2%80%A2%20VISUAL%20STORIES%20%E2%80%A2%20INSIGHTS&descAlignY=78&descSize=12&animation=fadeIn" width="100%" alt="Netflix Content Analysis title in signature red on a cinematic black background"/>
+<a href="https://github.com/tandlesanjana/Netflix-Content-Analysis"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=38&duration=2800&pause=900&color=E50914&center=true&vCenter=true&repeat=true&width=900&height=90&lines=NETFLIX+CONTENT+ANALYSIS" alt="Animated Netflix Content Analysis title in bright red"/></a>
+
+<sub>STREAMING DATA • VISUAL STORIES • INSIGHTS</sub>
 
 ### Discover patterns. Explore content. Turn data into insights. 🍿
 
