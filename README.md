@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:E50914,45:8E1738,100:221F1F&text=NETFLIX%20CONTENT%20ANALYSIS&fontColor=FFFFFF&fontSize=34&fontAlignY=38&desc=EXPLORE%20THE%20STREAMING%20CATALOGUE&descAlignY=62&descSize=14&animation=fadeIn" width="100%" alt="Netflix Content Analysis banner"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:050505,35:171717,65:65000B,100:E50914&text=NETFLIX%20CONTENT%20ANALYSIS&fontColor=FFFFFF&fontSize=38&fontAlignY=42&desc=STREAMING%20DATA%20%E2%80%A2%20VISUAL%20STORIES%20%E2%80%A2%20INSIGHTS&descAlignY=65&descSize=13&animation=fadeIn" width="100%" alt="Netflix Content Analysis — cinematic black and red banner"/>
 
 ### Discover patterns. Explore content. Turn data into insights. 🍿
 
